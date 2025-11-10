@@ -7,6 +7,8 @@ marks5 = 100
 
 sum=marks1+marks2+marks3+marks4+marks5
 avg=sum/5
+print("average marks : ",avg)
+
 
 if avg >= 90:
     print("Grade: A")
